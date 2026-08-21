@@ -5,8 +5,6 @@
         <div class="text-h6">Conexión CouchDB con Cookies</div>
       </q-card-section>
 
-      <!-- Formulario de Login -->
-
       <!-- Panel del Usuario Autenticado -->
       <q-card-section>
         <div class="text-subtitle1 text-positive q-mb-md">Bienvenido,</div>

@@ -1,4 +1,5 @@
 export default {
+  //se coloca contexto para facilitar la traduccion, la base es ingles recuerda.
   nav: {
     dashboard: 'Dashboard', // Context: Main menu of the app
     profile: 'My Profile', // Context: Main menu of the app
